@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "e63c448c9229c8f671a441dad3c210a9ec91ca840ebabbf6ee953458525f663c",
-      "source": {
-        "revision": "a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
-        "path": "README.md",
-        "sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a",
-        "authors": [
-          "user147204"
-        ],
-        "locator": "MathOverflow question 358187, revision one, sole paragraph",
-        "prior_credit": "user147204 posed this question. Yaakov Baruch noted the converse. Giulio Bresciani proved a conditional result for pairs. Levent Alpöge announced the unconditional binary result from the Alpöge–Anonymous–Claude project. The human contributors are Alpöge and an anonymous collaborator. Claude was the AI tool. Andrew Sutherland independently verified the Lean proofs."
-      },
       "reading": {
         "en": {
           "statement": "Suppose no polynomial $P\\in\\mathbb{Q}[x,y]$ induces a bijection $\\mathbb{Q}^2\\to\\mathbb{Q}$. Must it follow that no polynomial $R\\in\\mathbb{Q}[x,y,z]$ induces a bijection $\\mathbb{Q}^3\\to\\mathbb{Q}$?",
@@ -35,7 +23,43 @@
           "title": "二元与三元有理系数多项式给出的双射",
           "value": "已有结果排除了二元双射，这道题进一步追问三元情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Constants, polynomials omitting a variable and polynomials of unrestricted total degree are included. No regularity is imposed on a set-theoretic inverse.",
+        "correspondence": {
+          "conclusion": "Under the binary nonexistence hypothesis there is no ternary polynomial inducing a bijection onto the rationals.",
+          "correspondence": "The same existence predicate uses two and then three coordinates. Negation applies to the entire existential statement in each case. The polynomials can be chosen independently.",
+          "definitions": "A function on a finite coordinate type is an ordered tuple. Evaluation substitutes its entries into one polynomial. Bijectivity is the conjunction of injectivity and surjectivity.",
+          "hypotheses": "Evaluate each polynomial on all rational tuples of the indicated length. Each rational number must have exactly one preimage for a bijection. There is no degree bound and the inverse need not be polynomial.",
+          "reviewer": "site-review-kMLFuQFaCfTyhk1dcsAKO-8BSfXXUX6uHzMxQFtIiQg",
+          "scope": "The implication retains both negations from the post. The converse in the comments and the external proof of the binary premise are background. No proof of that premise is imported.",
+          "source_statement": "Suppose no polynomial $P\\in\\mathbb{Q}[x,y]$ induces a bijection $\\mathbb{Q}^2\\to\\mathbb{Q}$. Must it follow that no polynomial $R\\in\\mathbb{Q}[x,y,z]$ induces a bijection $\\mathbb{Q}^3\\to\\mathbb{Q}$?"
+        },
+        "dependencies": "Mathlib rational numbers, multivariate polynomial evaluation, finite index types for coordinates and bijectivity of functions.",
+        "domains": "Polynomials with rational coefficients evaluated on all ordered pairs or all ordered triples of rationals, with the rational numbers as codomain.",
+        "evidence": {
+          "audit_sha256": "5781dd51e02802b2056cff45d5cf0dabd4d107d5622a47fc3e50a0d907e58aff",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b52a216302e3d818b25f88558dcd35e80e64cc3196fd97fd5680457cf858e168"
+        },
+        "nonvacuity": "Both polynomial rings contain coordinate projections and both tuple spaces are nonempty. The implication does not assume the existence of a bijection in either dimension or assert the premise unconditionally.",
+        "preparer": "site-publication-a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
+        "reviewer": "site-review-kMLFuQFaCfTyhk1dcsAKO-8BSfXXUX6uHzMxQFtIiQg",
+        "source_sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a",
+        "target_digest": "e63c448c9229c8f671a441dad3c210a9ec91ca840ebabbf6ee953458525f663c"
+      },
+      "source": {
+        "authors": [
+          "user147204"
+        ],
+        "locator": "MathOverflow question 358187, revision one, sole paragraph",
+        "path": "README.md",
+        "prior_credit": "user147204 posed this question. Yaakov Baruch noted the converse. Giulio Bresciani proved a conditional result for pairs. Levent Alpöge announced the unconditional binary result from the Alpöge–Anonymous–Claude project. The human contributors are Alpöge and an anonymous collaborator. Claude was the AI tool. Andrew Sutherland independently verified the Lean proofs.",
+        "revision": "a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
+        "sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a"
+      },
+      "state": "ready",
+      "target_digest": "e63c448c9229c8f671a441dad3c210a9ec91ca840ebabbf6ee953458525f663c"
     }
   }
 }

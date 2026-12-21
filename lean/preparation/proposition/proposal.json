@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$f(x,y)\\in{\\mathbb Q}[x,y]{}$",
+      "id": "binary",
+      "lean_fragment": "∃ P : MvPolynomial (Fin n) ℚ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$f:{\\mathbb Q}\\times{\\mathbb Q}\\to {\\mathbb Q}$",
+      "id": "inputs",
+      "lean_fragment": "fun x : Fin n → ℚ => MvPolynomial.eval x P",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "if there is no polynomial",
+      "id": "premise",
+      "lean_fragment": "¬ hasRationalPolynomialBijection 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Does this implies strongly that there is no polynomial",
+      "id": "implication",
+      "lean_fragment": "¬ hasRationalPolynomialBijection 2 → ¬ hasRationalPolynomialBijection 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$f(x,y,z)\\in{\\mathbb Q}[x,y,z]{}$",
+      "id": "ternary",
+      "lean_fragment": "hasRationalPolynomialBijection 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is a bijection",
+      "id": "bijection",
+      "lean_fragment": "Function.Bijective (fun x : Fin n → ℚ => MvPolynomial.eval x P)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
+  "reading": {
+    "en": {
+      "contribution": "With the binary premise established, the remaining issue is whether a polynomial on rational triples can be bijective onto the rationals. The original direction of implication is retained.",
+      "credit": "user147204 posed this question. Yaakov Baruch noted the converse. Giulio Bresciani proved a conditional result for pairs. Levent Alpöge announced the unconditional binary result from the Alpöge–Anonymous–Claude project. The human contributors are Alpöge and an anonymous collaborator. Claude was the AI tool. Andrew Sutherland independently verified the Lean proofs.",
+      "motivation": "A polynomial that pairs two rationals bijectively could be used again to encode a third. Does the existence of an encoding of triples also force one for pairs?",
+      "statement": "Suppose no polynomial $P\\in\\mathbb{Q}[x,y]$ induces a bijection $\\mathbb{Q}^2\\to\\mathbb{Q}$. Must it follow that no polynomial $R\\in\\mathbb{Q}[x,y,z]$ induces a bijection $\\mathbb{Q}^3\\to\\mathbb{Q}$?",
+      "title": "Polynomial bijections from pairs and triples of rationals"
+    },
+    "zh": {
+      "contribution": "二元情形的前提已有证明，剩下的问题是三元有理系数多项式能否把所有有理数三元组双射到有理数。题面保留原帖的蕴含方向。",
+      "credit": "user147204 提出原问，Yaakov Baruch 指出逆命题成立。Giulio Bresciani 给出二元情形的条件结论。Levent Alpöge 公布了 Alpöge–Anonymous–Claude 项目的二元无条件结果。人类贡献者为 Alpöge 和一位匿名合作者，Claude 是使用的人工智能工具。Andrew Sutherland 独立核验了 Lean 证明。",
+      "motivation": "若能用一个多项式把一对有理数双射到有理数，就能重复使用它来编码三个数。若先有三元双射，是否一定也有二元双射？",
+      "statement": "假设不存在能给出双射 $\\mathbb{Q}^2\\to\\mathbb{Q}$ 的多项式 $P\\in\\mathbb{Q}[x,y]$。能否推出也不存在能给出双射 $\\mathbb{Q}^3\\to\\mathbb{Q}$ 的多项式 $R\\in\\mathbb{Q}[x,y,z]$？",
+      "title": "二元与三元有理系数多项式给出的双射"
+    }
+  },
+  "repository": "lean4human/L4H-20261221-221811-8B70-RationalPolynomialBijectionsTwoAndThreeVariables",
+  "review_scope": {
+    "boundary_cases": "Constants, polynomials omitting a variable and polynomials of unrestricted total degree are included. No regularity is imposed on a set-theoretic inverse.",
+    "correspondence": {
+      "conclusion": "Under the binary nonexistence hypothesis there is no ternary polynomial inducing a bijection onto the rationals.",
+      "correspondence": "The same existence predicate uses two and then three coordinates. Negation applies to the entire existential statement in each case. The polynomials can be chosen independently.",
+      "definitions": "A function on a finite coordinate type is an ordered tuple. Evaluation substitutes its entries into one polynomial. Bijectivity is the conjunction of injectivity and surjectivity.",
+      "hypotheses": "Evaluate each polynomial on all rational tuples of the indicated length. Each rational number must have exactly one preimage for a bijection. There is no degree bound and the inverse need not be polynomial.",
+      "reviewer": "site-review-kMLFuQFaCfTyhk1dcsAKO-8BSfXXUX6uHzMxQFtIiQg",
+      "scope": "The implication retains both negations from the post. The converse in the comments and the external proof of the binary premise are background. No proof of that premise is imported.",
+      "source_statement": "Suppose no polynomial $P\\in\\mathbb{Q}[x,y]$ induces a bijection $\\mathbb{Q}^2\\to\\mathbb{Q}$. Must it follow that no polynomial $R\\in\\mathbb{Q}[x,y,z]$ induces a bijection $\\mathbb{Q}^3\\to\\mathbb{Q}$?"
+    },
+    "dependencies": "Mathlib rational numbers, multivariate polynomial evaluation, finite index types for coordinates and bijectivity of functions.",
+    "domains": "Polynomials with rational coefficients evaluated on all ordered pairs or all ordered triples of rationals, with the rational numbers as codomain.",
+    "nonvacuity": "Both polynomial rings contain coordinate projections and both tuple spaces are nonempty. The implication does not assume the existence of a bijection in either dimension or assert the premise unconditionally.",
+    "preparer": "site-publication-a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
+    "reviewer": "site-review-kMLFuQFaCfTyhk1dcsAKO-8BSfXXUX6uHzMxQFtIiQg",
+    "source_sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a",
+    "target_digest": "e63c448c9229c8f671a441dad3c210a9ec91ca840ebabbf6ee953458525f663c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "user147204"
+    ],
+    "locator": "MathOverflow question 358187, revision one, sole paragraph",
+    "path": "README.md",
+    "prior_credit": "user147204 posed this question. Yaakov Baruch noted the converse. Giulio Bresciani proved a conditional result for pairs. Levent Alpöge announced the unconditional binary result from the Alpöge–Anonymous–Claude project. The human contributors are Alpöge and an anonymous collaborator. Claude was the AI tool. Andrew Sutherland independently verified the Lean proofs.",
+    "revision": "a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
+    "sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a"
+  },
+  "source_digest": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a",
+  "sources": {
+    "README.md": {
+      "sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.MvPolynomial.Eval\nimport Mathlib.Data.Rat.Defs\n\ndef hasRationalPolynomialBijection (n : ℕ) : Prop :=\n  ∃ P : MvPolynomial (Fin n) ℚ,\n    Function.Bijective (fun x : Fin n → ℚ => MvPolynomial.eval x P)\n\ndef wishpool_target_prop : Prop :=\n  ¬ hasRationalPolynomialBijection 2 → ¬ hasRationalPolynomialBijection 3\n",
+    "state": "preparing",
+    "target_digest": "e63c448c9229c8f671a441dad3c210a9ec91ca840ebabbf6ee953458525f663c"
+  },
+  "target_id": "proposition"
+}

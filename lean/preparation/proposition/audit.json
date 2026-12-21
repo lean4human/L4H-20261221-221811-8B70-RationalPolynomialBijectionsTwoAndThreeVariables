@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The constant polynomial and projections are included as candidates and fail injectivity on distinct pairs.",
+      "clause": "binary",
+      "conclusion": "Binary nonexistence excludes the polynomial together with its claimed bijective evaluation.",
+      "definitions": "The finite index type of cardinality two fixes the available coordinates while permitting polynomials that omit one.",
+      "dependencies": "The pair representation in the external binary theorem matches finite two-coordinate functions via coordinate evaluation.",
+      "hypotheses": "No coefficient, degree or monomial restriction is added to the premise about binary polynomials.",
+      "nonvacuity": "The admissible ring includes constants and coordinate variables, so the polynomial quantifier has actual inputs.",
+      "quantifiers": "The existence predicate ranges over every polynomial with rational coefficients in exactly two available variables.",
+      "scope_and_credit": "The parent hypothesis is the condition stated in the sole paragraph of the first MathOverflow revision.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Even tuples with zero entries or repeated entries are included in the domain.",
+      "clause": "inputs",
+      "conclusion": "The evaluation function substitutes the input in the same polynomial at each tuple.",
+      "definitions": "A function on the finite coordinate index specifies one rational value for each entry of an ordered tuple.",
+      "dependencies": "Mathlib multivariate evaluation uses the exact rational coefficient ring with no numerical approximation.",
+      "hypotheses": "The codomain is all of the rational numbers, with no restriction to attainable values.",
+      "nonvacuity": "The zero tuple and the tuple with a single coordinate one are two distinct admitted inputs.",
+      "quantifiers": "The bijectivity test ranges over every ordered input tuple and every rational output.",
+      "scope_and_credit": "The domain encodes the products written in the original post for both dimensions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A polynomial can be surjective without being bijective, as with the first-coordinate projection.",
+      "clause": "premise",
+      "conclusion": "The prior binary result supplies exactly this premise after identifying pairs with finite tuples.",
+      "definitions": "Nonexistence here excludes a binary polynomial whose evaluation is injective and surjective together.",
+      "dependencies": "The cited rational-case proof refers to a separate completed no-pairing theorem. The assigned Lean proposition does not import it.",
+      "hypotheses": "The Lean target takes this nonexistence as the antecedent of an implication.",
+      "nonvacuity": "Independent verification reports a proof of the binary premise in the pinned project.",
+      "quantifiers": "The outer negation covers the entire existential predicate in dimension two.",
+      "scope_and_credit": "The later result is background for the original MathOverflow question's premise.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The converse observation in comment 900846 composes hypothetical binary bijections and has the opposite logical direction.",
+      "clause": "implication",
+      "conclusion": "The claim asks whether binary nonexistence entails ternary nonexistence.",
+      "definitions": "The predicate is instantiated twice with its original dimension parameter.",
+      "dependencies": "Bresciani's theorem uses weak Bombieri–Lang for surfaces and addresses pairs. The later pinned proof addresses the binary premise unconditionally.",
+      "hypotheses": "No assumed relationship between the two hypothetical polynomials appears in the statement.",
+      "nonvacuity": "The verified binary premise makes the ternary conclusion the outstanding part of the implication.",
+      "quantifiers": "The logical direction runs from no binary polynomial bijection to no ternary polynomial bijection.",
+      "scope_and_credit": "The direction matches the original MathOverflow paragraph and both published translations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A polynomial omitting one coordinate takes the same value on tuples differing only in that coordinate.",
+      "clause": "ternary",
+      "conclusion": "The conclusion excludes every polynomial whose evaluation is a bijection on rational triples.",
+      "definitions": "The type of possible inputs consists of all functions from a three-element finite type to the rationals.",
+      "dependencies": "The two-dimensional theorem in the cited pinned project is distinct from this three-dimensional conclusion.",
+      "hypotheses": "No inverse polynomial, degree bound or surjectivity assumption appears separately.",
+      "nonvacuity": "The ternary domain contains tuples such as zero and a tuple with last entry one.",
+      "quantifiers": "The conclusion negates existence over all multivariate polynomials with three available coordinates.",
+      "scope_and_credit": "The ternary conclusion matches the final question in the source paragraph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero polynomial has too many preimages of zero and no preimage of one.",
+      "clause": "bijection",
+      "conclusion": "Every rational number must have exactly one preimage for bijectivity.",
+      "definitions": "Function.Bijective expresses the conjunction of injectivity and surjectivity.",
+      "dependencies": "The external binary result uses the same Mathlib predicate on the pairs of rational numbers.",
+      "hypotheses": "The source imposes no regularity on a set-theoretic inverse to the evaluation.",
+      "nonvacuity": "A coordinate projection is an allowed surjective map and has multiple preimages, illustrating the two separate requirements.",
+      "quantifiers": "Injectivity compares every pair of input tuples and surjectivity requires one input for each rational output.",
+      "scope_and_credit": "The interpretation follows the source word bijection in both arities.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b52a216302e3d818b25f88558dcd35e80e64cc3196fd97fd5680457cf858e168",
+  "repository": "lean4human/L4H-20261221-221811-8B70-RationalPolynomialBijectionsTwoAndThreeVariables",
+  "reviewer_operation": "site-review-kMLFuQFaCfTyhk1dcsAKO-8BSfXXUX6uHzMxQFtIiQg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The sole paragraph asks whether nonexistence of a binary bijection entails nonexistence of a ternary bijection. Both sides use every multivariate rational polynomial and evaluate on all ordered rational tuples of the stated dimension. The exact Lean file preserves the direction and full domains. The external result settles only the binary premise.",
+  "source_digest": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a",
+  "target_id": "proposition"
+}
