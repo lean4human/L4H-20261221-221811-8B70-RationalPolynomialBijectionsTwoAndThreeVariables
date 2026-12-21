@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-221811-8B70-RationalPolynomialBijectionsTwoAndThreeVariables",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e63c448c9229c8f671a441dad3c210a9ec91ca840ebabbf6ee953458525f663c",
+      "source": {
+        "revision": "a0893c6e0a1326403dbfcc39ca5d239cc3e395c6",
+        "path": "README.md",
+        "sha256": "064c1631cef7b13a84a76134325bb6916ac602484e5cd0707c48be4584d9729a",
+        "authors": [
+          "user147204"
+        ],
+        "locator": "MathOverflow question 358187, revision one, sole paragraph",
+        "prior_credit": "user147204 posed this question. Yaakov Baruch noted the converse. Giulio Bresciani proved a conditional result for pairs. Levent Alpöge announced the unconditional binary result from the Alpöge–Anonymous–Claude project. The human contributors are Alpöge and an anonymous collaborator. Claude was the AI tool. Andrew Sutherland independently verified the Lean proofs."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose no polynomial $P\\in\\mathbb{Q}[x,y]$ induces a bijection $\\mathbb{Q}^2\\to\\mathbb{Q}$. Must it follow that no polynomial $R\\in\\mathbb{Q}[x,y,z]$ induces a bijection $\\mathbb{Q}^3\\to\\mathbb{Q}$?",
+          "title": "Polynomial bijections from pairs and triples of rationals",
+          "value": "The known result for pairs makes the step to triples the outstanding part of this question."
+        },
+        "zh": {
+          "statement": "假设不存在能给出双射 $\\mathbb{Q}^2\\to\\mathbb{Q}$ 的多项式 $P\\in\\mathbb{Q}[x,y]$。能否推出也不存在能给出双射 $\\mathbb{Q}^3\\to\\mathbb{Q}$ 的多项式 $R\\in\\mathbb{Q}[x,y,z]$？",
+          "title": "二元与三元有理系数多项式给出的双射",
+          "value": "已有结果排除了二元双射，这道题进一步追问三元情形。"
+        }
+      }
+    }
+  }
 }
